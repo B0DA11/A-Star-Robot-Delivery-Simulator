@@ -105,3 +105,7 @@ Faculty of Computing and Data Science
 ## Preview
 
 A robot navigates through a grid environment, collects colored boxes, avoids obstacles, and dynamically recalculates the optimal route when the environment changes.
+
+## Preview
+
+![Project Preview](preview.png)
